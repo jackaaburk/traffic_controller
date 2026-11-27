@@ -2,9 +2,18 @@
 - Date and time: 2026-11-25, 10:23 PM
 - Goal: Create an empty RTL project for the Arty A7-100T inside the repo's vivado/ folder.
 - What I did: Created the repo folders and ran git init. Created project traffic_controller in Vivado as an RTL project with no sources added, and selected the part xc7a100tcsg324-1.
-- Settings or values used: Vivado 2026.1; Windows 11 build 26200; project path vivado/traffic_controller; "Create project subdirectory" checked.
-- Result (pass / fail): Pass. The project opened with no errors.
-- Evidence: docs/img/03-project-summary.png
-- Problems and fixes: The project location first pointed at the repo root, which would have created a stray traffic_controller/traffic_controller folder. Changed it to the vivado folder. (Delete this line if you didn't hit it.)
-- Git commit: Step 3: feat: created empty vivado project
+- Settings or values used: Vivado 2026.1; Windows 11 build 26200; project path vivado/traffic_controller
+- Result (pass / fail): pass
+- Git commit: feat: created empty vivado project
 - Next step: Step 4, write tick_gen.sv and its testbench.
+
+## Step 4: Write top level verilog, tick gen, and traffic controller
+- Date and time: 2026-11-26, 10:01 PM
+- Goal: Write verilog code for traffic controller
+- What I did: Made traffic_controller.v file with a tick generator for a second, and a traffic_controller module that controls Arty lamps at a specified rate for a north-south light and east-west light.
+- Settings or values used: Vivado 2026.1; Windows 11 build 26200; project path vivado/traffic_controller
+- Result (pass / fail): pass
+- Evidence: img/![step4evidence](./img/step4evidence.png), reports/![statediagram](./img/statediagram.png) ![statetable](./img/statetable.png)
+
+- Git commit: feat: wrote top level and traffic controller code
+- Next step: Step 5, test bench
