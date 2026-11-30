@@ -28,3 +28,14 @@
 
 - Git commit: chore: added evidence for step 5 and made write up for it
 - Next step: Step 6, test bench
+
+## Step 6: Run testbench and view sim results
+- Date and time: 2026-11-30, 1:59 AM
+- Goal: Run simulation before programming Arty and make sure it runs as intended
+- What I did: Ran simulation after fixing hierarchy (forgot to make it the top level sim) and checked the behavioral simulation, in which all states looked correct.
+- Settings or values used: Vivado 2026.1; Windows 11 build 26200; project path vivado/traffic_controller
+- Result (pass / fail): pass
+- Evidence: img/![step6evidence](./img/step6evidence.png)
+
+- Git commit: feat: ran testbench and checked behavioral simulation results
+- Next step: Step 7, synthesize, implement, build bitstream
