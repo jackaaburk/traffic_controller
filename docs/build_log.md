@@ -39,3 +39,19 @@
 
 - Git commit: feat: ran testbench and checked behavioral simulation results
 - Next step: Step 7, synthesize, implement, build bitstream
+
+## Step 7: Synthesize, Implement, Build Bitstream
+- Date and time: 2026-11-30, 1:54 PM
+- Goal: Synthesize, implement, and build the bitstream for design, review timing analysis.
+- What I did: Synthesized, implemented, and built bitstream without programming device. Reviewed timing analysis as well as LUTs and FFs.
+- Settings or values used: Vivado 2026.1; Windows 11 build 26200; project path vivado/traffic_controller
+- Result (pass / fail): pass
+  - Setup: WNS 5.950 ns, TNS 0.000 ns, 0 failing endpoints of 99.
+  - Hold: WHS 0.176 ns, THS 0.000 ns, 0 failing endpoints of 99.
+  - Pulse width: WPWS 4.500 ns, TPWS 0.000 ns, 0 failing endpoints of 46.
+  - Utilization: 22 LUTs, 45 flip-flops.
+  - Warnings: 14 warnings, 0 critical warnings. Expected: 14, unused buttons defined in constraints.
+- Evidence: img/![step7evidence1](./img/step7evidence1.png) img/![step7evidence2](./img/strep7evidence2.png)
+
+- Git commit: feat: synth, implement, bitstream, data analysis
+- Next step: Step 8, program device
