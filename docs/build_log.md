@@ -13,7 +13,7 @@
 - What I did: Made traffic_controller.v file with a tick generator for a second, and a traffic_controller module that controls Arty lamps at a specified rate for a north-south light and east-west light.
 - Settings or values used: Vivado 2026.1; Windows 11 build 26200; project path vivado/traffic_controller
 - Result (pass / fail): pass
-- Evidence: img/![step4evidence](./img/step4evidence.png) reports/![statediagram](../reports/statediagram.png) ![statetable](../reports/statetable.png)
+- Evidence: img/![step4evidence](./img/step4evidence.png) reports/![statediagram](img/statediagram.png) ![statetable](img/statetable.png)
 
 - Git commit: feat: wrote top level and traffic controller code
 - Next step: Step 5, constraints
