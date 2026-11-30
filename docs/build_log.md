@@ -17,3 +17,14 @@
 
 - Git commit: feat: wrote top level and traffic controller code
 - Next step: Step 5, test bench
+
+## Step 5: Copy constraints from Arty A7 documentation repo
+- Date and time: 2026-11-30, 1:16 AM
+- Goal: Copy needed constraint lines from documentation repo
+- What I did: Copied 4 button lines (only BTN0 used as reset), 2 rgb lights and led lights for heart beat.
+- Settings or values used: Vivado 2026.1; Windows 11 build 26200; project path vivado/traffic_controller
+- Result (pass / fail): pass
+- Evidence: img/![step4evidence](./img/step4evidence.png) reports/![statediagram](../reports/statediagram.png) ![statetable](../reports/statetable.png)
+
+- Git commit: feat: wrote top level and traffic controller code
+- Next step: Step 5, test bench
