@@ -25,10 +25,10 @@ Made a step-by-step process to use to create this project, I did not bother comm
 
 ## Build
 
-1. Make a Vivado RTL project with the device 'xc7a100tcsg324-1'.
-2. Add ['src/top.sv'](src/top.sv) and ['src/traffic_controller.v'](src/traffic_controller.v) as your design sources, ensure that top.sv is the top file.
-3. Add ['constraints/arty.xdc'](constraints/arty.xdc) as the constraints file.
-4. Simulate using ['sim/tb_traffic.sv'](siom/tb_traffic.sv) as a sim source, make it the top simulation and run it as a behavioral sim.
+1. Make a Vivado RTL project with the device `xc7a100tcsg324-1`.
+2. Add [`src/top.sv`](src/top.sv) and [`src/traffic_controller.v`](src/traffic_controller.v) as your design sources, ensure that top.sv is the top file.
+3. Add [`constraints/arty.xdc`](constraints/arty.xdc) as the constraints file.
+4. Simulate using [`sim/tb_traffic.sv`](siom/tb_traffic.sv) as a sim source, make it the top simulation and run it as a behavioral sim.
 5. Synthesize, implement, build bitstream, then open the hardware manager and connect to the Arty using a micro usb to usb A and program it with the .bit file.
 
 ### Note
