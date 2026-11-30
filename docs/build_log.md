@@ -55,3 +55,15 @@
 
 - Git commit: feat: synth, implement, bitstream, data analysis
 - Next step: Step 8, program device
+
+
+
+## Step 8: Program Device
+- Date and time: 2026-11-30, 2:58 PM
+- Goal: Check real world activity and validity of design on Arty A7
+- What I did: Auto-connected to the Arty A7-100T and programmed it with bitstream (CB860100B47D902B83C2A71F21F07456FD6353683793E14376A7960C1260663D, SHA-256).
+- Settings or values used: Vivado 2026.1; Windows 11 build 26200; project path vivado/traffic_controller, micro usb to usb A
+- Result (pass / fail): pass, worked correctly with reset button and changing NS/EW lights.
+- Evidence: img/![step8evidence](./img/step8evidence.png)
+
+- Git commit: test: programmed Arty with bitstream

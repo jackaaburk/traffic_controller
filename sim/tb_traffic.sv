@@ -28,14 +28,13 @@ module tb_traffic;
 
     always #5 clk = ~clk;   // 100 MHz
 
-    // Safety check: both directions must never be green at once
     always @(posedge clk)
         assert (!(ns[0] && ew[0]))
             else $error("Both directions green at %0t", $time);
 
     initial begin
         #100 rst = 1'b0;
-        #(10 * 100 * 40);   // run about 40 simulated seconds
+        #(10 * 100 * 40);
         $display("Simulation finished");
         $finish;
     end
