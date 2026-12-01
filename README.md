@@ -1,6 +1,6 @@
 # FPGA Traffic Light Controller
 
-I built and tested a two-way intersection traffic light controller on a Diligent Arty A7-100T FPGA. The controller uses red, blue, and green (blue replacing yellow) lights, with changeable durations for each color.
+I built and tested a two-way intersection traffic light controller on a Digilent Arty A7-100T FPGA. The controller uses red, blue, and green (blue replacing yellow) lights, with changeable durations for each color.
 
 ## How it works
 
